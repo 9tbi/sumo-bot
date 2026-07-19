@@ -1,0 +1,35 @@
+Summary for 9tbot-0.1.0 (2).jar
+
+
+dekrypted.kryptmod.9tbot.bot.BotBase
+----------------------------
+
+invoke()
+  Unable to fully structure code
+  Could not resolve type clashes
+onChat(net.minecraftforge.client.event.ClientChatReceivedEvent )
+  Unable to fully structure code
+handleStats(com.google.gson.JsonObject java.lang.String )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+dekrypted.kryptmod.9tbot.bot.bots.Classic
+----------------------------
+
+onTick()
+  Unable to fully structure code
+
+
+dekrypted.kryptmod.9tbot.bot.bots.OP
+----------------------------
+
+onTick()
+  Unable to fully structure code
+
+
+dekrypted.kryptmod.9tbot.bot.bots.Sumo
+----------------------------
+
+onTick()
+  Unable to fully structure code

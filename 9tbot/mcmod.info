@@ -1,0 +1,18 @@
+[
+    {
+        "modid": "9tbot",
+        "name": "9tbot",
+        "description": "If you see this you get 1 million years of good luck.",
+        "version": "0.1.0",
+        "mcversion": "1.8.9",
+        "url": "",
+        "updateUrl": "",
+        "authorList": [
+            "9tb"
+        ],
+        "credits": "",
+        "logoFile": "",
+        "screenshots": [],
+        "dependencies": []
+    }
+]
